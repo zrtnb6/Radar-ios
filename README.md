@@ -89,6 +89,16 @@ Release 里一个 IPA 都没有时，详情页会明确写「该版本没有 IPA
 
 上 [Releases](https://github.com/zrtnb6/Radar-ios/releases/latest) 下最新 IPA：
 
+**推荐：添加 AltStore / SideStore 软件源**，之后新版本会在应用内提示更新，不用再手动下载 IPA。在 AltStore 或 SideStore 里添加下面这个源地址：
+
+```
+https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/source.json
+```
+
+也可以直接点这个链接添加：[Add to AltStore](altstore://source?url=https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/source.json) · [Add to SideStore](sidestore://source?url=https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/source.json)
+
+手动下载：
+
 ```
 https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa
 ```
