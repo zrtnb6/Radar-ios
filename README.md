@@ -4,6 +4,11 @@
 
 Radar macOS 版的孪生兄弟，专门监控 **IPA** 。
 
+> **English:** Radar-ios is a native iOS app that watches the GitHub repositories you care about, notifies you when a new release ships, and downloads IPA assets in-app so you can sideload them with AltStore, SideStore, or TrollStore. Never miss an IPA update again.
+>
+> 💻 Looking for the Mac version? See [Radar](https://github.com/zrtnb6/Radar) — the macOS companion that watches for DMG releases and downloads them in-app.
+
+
 ![iOS](https://img.shields.io/badge/iOS-17.0%2B-black?logo=apple&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/Swift-SwiftUI%20·%20SwiftData-F05138?logo=swift&logoColor=white)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
