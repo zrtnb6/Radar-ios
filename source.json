@@ -29,7 +29,7 @@
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-11-21T05:14:42Z",
-          "localizedDescription": "First public release. Watch GitHub repositories, get notified about new releases, and download IPA assets in-app.",
+          "localizedDescription": "原生 iOS 版 Radar，随手盯 GitHub 仓库的 Release，IPA 直接下。\n\n**桌面版**\n\n- [Radar（macOS）](https://github.com/zrtnb6/Radar) — 菜单栏监控，DMG 分发\n\n**这一版做了什么**\n\n- 附件识别从 DMG 换成 IPA：按扩展名判定、大小写不敏感、不信任 Content-Type；IPA 置顶并绿色高亮，默认只显示 IPA\n- 后台刷新走 `BGAppRefreshTask`，前台 5 分钟轻量检查，回前台补查\n- 下载走 background URLSession，落盘 `Documents/Downloads`，在「文件」App 里可直接分享给 AltStore / Sideloadly\n- 本地通知 + 图标角标 + 点按深链（`radar://repo/owner/name`）\n- iPhone 单列，iPad 与横屏自动切分栏\n\n**安装**\n\n未签名 IPA，自行侧载重签（AltStore / Sideloadly / TrollStore）。证书到期需重装。\n\n- 架构：`arm64`\n- 最低系统：iOS 17.0\n- 体积：653 KB（668,320 字节）\n- Bundle ID：`com.releaseradar.ios`\n\n**已知限制**\n\n后台下载会话依赖系统守护进程，未签名开发包上可能连不上，此时会自动降级前台会话重试一次。真要长时间挂后台下载，建议用自签证书重签后安装。",
           "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
           "size": 668320,
           "minOSVersion": "17.0"
@@ -37,7 +37,7 @@
       ],
       "version": "1.0.0",
       "versionDate": "2026-11-21T05:14:42Z",
-      "versionDescription": "First public release.",
+      "versionDescription": "原生 iOS 版 Radar，随手盯 GitHub 仓库的 Release，IPA 直接下。\n\n**桌面版**\n\n- [Radar（macOS）](https://github.com/zrtnb6/Radar) — 菜单栏监控，DMG 分发\n\n**这一版做了什么**\n\n- 附件识别从 DMG 换成 IPA：按扩展名判定、大小写不敏感、不信任 Content-Type；IPA 置顶并绿色高亮，默认只显示 IPA\n- 后台刷新走 `BGAppRefreshTask`，前台 5 分钟轻量检查，回前台补查\n- 下载走 background URLSession，落盘 `Documents/Downloads`，在「文件」App 里可直接分享给 AltStore / Sideloadly\n- 本地通知 + 图标角标 + 点按深链（`radar://repo/owner/name`）\n- iPhone 单列，iPad 与横屏自动切分栏\n\n**安装**\n\n未签名 IPA，自行侧载重签（AltStore / Sideloadly / TrollStore）。证书到期需重装。\n\n- 架构：`arm64`\n- 最低系统：iOS 17.0\n- 体积：653 KB（668,320 字节）\n- Bundle ID：`com.releaseradar.ios`\n\n**已知限制**\n\n后台下载会话依赖系统守护进程，未签名开发包上可能连不上，此时会自动降级前台会话重试一次。真要长时间挂后台下载，建议用自签证书重签后安装。",
       "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
       "size": 668320,
       "appPermissions": {
