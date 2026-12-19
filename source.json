@@ -1,0 +1,50 @@
+{
+  "name": "Radar",
+  "identifier": "com.releaseradar.source",
+  "subtitle": "GitHub release monitor for iOS",
+  "description": "Radar watches the GitHub repositories you care about, notifies you when a new release ships, and downloads IPA assets in-app for sideloading.",
+  "iconURL": "https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+  "website": "https://github.com/zrtnb6/Radar-ios",
+  "tintColor": "1358AA",
+  "featuredApps": [
+    "com.releaseradar.ios"
+  ],
+  "apps": [
+    {
+      "name": "Radar",
+      "bundleIdentifier": "com.releaseradar.ios",
+      "developerName": "zrtnb6",
+      "subtitle": "Never miss an IPA release",
+      "localizedDescription": "Radar is a native SwiftUI app that watches GitHub repositories, sends a notification when a new release ships, and downloads IPA assets right inside the app so you can sideload them with AltStore, SideStore, or TrollStore.\n\nFeatures:\n- IPA assets highlighted and sorted first\n- In-app downloads that continue in the background\n- New-release notifications, each release announced only once\n- Optional GitHub token stored in Keychain for higher API limits and private repositories\n- No accounts, no telemetry, all data stays on your device\n\nRequires iOS 17.0 or later. Mac companion: https://github.com/zrtnb6/Radar",
+      "iconURL": "https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+      "tintColor": "1358AA",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/Documentation/screenshots/radar-list.png",
+        "https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/Documentation/screenshots/radar-detail.png",
+        "https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/Documentation/screenshots/radar-settings.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-21T05:14:42Z",
+          "localizedDescription": "First public release. Watch GitHub repositories, get notified about new releases, and download IPA assets in-app.",
+          "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
+          "size": 668320,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-11-21T05:14:42Z",
+      "versionDescription": "First public release.",
+      "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
+      "size": 668320,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      }
+    }
+  ],
+  "news": []
+}
