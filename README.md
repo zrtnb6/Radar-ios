@@ -12,7 +12,7 @@ Radar macOS 版的孪生兄弟，专门监控 **IPA** 。
 ![iOS](https://img.shields.io/badge/iOS-17.0%2B-black?logo=apple&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/Swift-SwiftUI%20·%20SwiftData-F05138?logo=swift&logoColor=white)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Download IPA](https://img.shields.io/badge/download-IPA%20653%20KB-2ea44f?logo=apple&logoColor=white)](https://github.com/zrtnb6/Radar-ios/releases/latest)
 
 ---
@@ -240,6 +240,6 @@ xcrun simctl launch <device-udid> com.releaseradar.ios --ui-fixtures --ui-tab=se
 
 ## 许可证
 
-[MIT License](LICENSE) © 2026 zrtnb6
+[MITNC-1.0](LICENSE) © 2026 zrtnb6
 
 macOS 版见 [zrtnb6/Radar](https://github.com/zrtnb6/Radar)。
